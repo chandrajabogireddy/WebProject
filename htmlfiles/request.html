@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Items - Donato Hub</title>
+    <link rel="stylesheet" type="text/css" href="../cssfiles/request.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <header class="topbar">
+        <div class="contact-bar">
+            <span>help@donatohub.com | +91 1800 3000</span>
+            <a href="./donar.html" class="donate-btn">Donate Now</a>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">DONATO HUB</div>
+        <ul class="nav-links">
+            <li><a href="../htmlfiles/homepage.html" target="_blank">Home</a></li>
+            <li><a href="../htmlfiles/admin.html" target="_blank">Admin</a></li>
+            <li><a href="../htmlfiles/reciptent1.html" target="_blank">Recipient</a></li>
+            <li><a href="../htmlfiles/donar.html" target="_blank">Donor</a></li>
+            <li><a href="../htmlfiles/track.html" target="_blank">Track Order</a></li>
+            <li><a href="../htmlfiles/contact.html" target="_blank">Contact</a></li>
+            <li><a href="../htmlfiles/login.html" target="_blank">Login</a></li>
+            <li><a href="../htmlfiles/signup.html" target="_blank">Signup</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Request Items<br>for a better world</h1>
+            <p>“Helping others is the secret to happiness. Fill out the form below to request items.”</p>
+        </div>
+        <div class="hero-form">
+            <form id="requestForm">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required />
+
+                <label for="items">Desired Items</label>
+                <input type="text" id="items" placeholder="Enter your required items" required />
+
+                <h4>Gender</h4>
+                <div class="gender-group">
+                    <div class="gender-option">
+                        <input type="radio" id="gender_female" name="gender" value="female" required />
+                        <label for="gender_female">Female</label>
+                    </div>
+                    <div class="gender-option">
+                        <input type="radio" id="gender_male" name="gender" value="male" required />
+                        <label for="gender_male">Male</label>
+                    </div>
+                </div>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required />
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required />
+
+                <button type="submit" class="btn-primary">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <hr>
+        <p>Donato Hub © 2025</p>
+    </footer>
+</body>
+</html>

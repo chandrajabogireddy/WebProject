@@ -1,0 +1,190 @@
+/* ---------------------------------
+   GLOBAL STYLES
+----------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f6f6f6;
+    color: #333;
+}
+
+/* ---------------------------------
+   TOP BAR
+----------------------------------- */
+.topbar {
+    background: #ff5e14;
+    padding: 8px 20px;
+    color: white;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar .donate-btn {
+    background: #222;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ---------------------------------
+   NAVBAR
+----------------------------------- */
+.navbar {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff5e14;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ff5e14;
+}
+
+.nav-links li .active {
+    color: #ff5e14;
+    border-bottom: 2px solid #ff5e14;
+    padding-bottom: 4px;
+}
+
+/* ---------------------------------
+   CONTACT LAYOUT
+----------------------------------- */
+.contact-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding: 50px 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 45%;
+    min-width: 320px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* ---------------------------------
+   FORM ELEMENTS
+----------------------------------- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin: 10px 0 4px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff5e14;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* ---------------------------------
+   BUTTON
+----------------------------------- */
+.btn {
+    background: #ff5e14;
+    border: none;
+    padding: 14px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e84f0a;
+    transform: translateY(-2px);
+}
+
+/* ---------------------------------
+   FOOTER
+----------------------------------- */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #ff5e14;
+    color: white;
+}
+
+.footer p {
+    padding-top: 10px;
+}
+
+/* ---------------------------------
+   RESPONSIVE DESIGN
+----------------------------------- */
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}

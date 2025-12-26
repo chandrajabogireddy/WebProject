@@ -1,0 +1,179 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f6f6f6;
+    color: #333;
+    
+}
+
+
+.topbar {
+    background: #ff5e14;
+    padding: 8px 20px;
+    color: #fff;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar .donate-btn {
+    background: #222;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 28px;
+    color: #ff5e14;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: white;
+}
+
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+   background: url('../images/hands.webp') center/cover no-repeat;
+    height: 500px;
+    color: white;
+    position: relative;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: #ff5e14;
+    color: #fff;
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #333;
+}
+
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+}
+
+.feature-box {
+    width: 30%;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.orange {
+    background: #ff5e14;
+}
+
+.gray {
+    background: #7a7a7a;
+}
+
+.light {
+    background: #d3d3d3;
+    color: #333;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #ff5e14;
+    color: white;
+}
+
+.footer p {
+    padding-top: 10px;
+}
+.active
+{
+    background-color: hsl(39, 93%, 73%);
+    color: black;
+    padding: 10px 8px;
+    border-radius: 8px;
+}
+body{
+    background-image: url(../htmlfiles/WhatsApp\ Image\ 2025-12-15\ at\ 11.22.07_cc2fcb37.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}

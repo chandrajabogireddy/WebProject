@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor Dashboard | Donato Hub</title>
+    <link rel="stylesheet" href="../cssfiles/donar.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+        <span>help@donatohub.com | +91 98765 43210</span>
+        <a href="#" class="donate-btn">Donate Now</a>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">DONATO HUB</div>
+        <ul class="nav-links">
+            <li><a href="../htmlfiles/homepage.html">Home</a></li>
+            <li><a href="../htmlfiles/admin.html">Admin</a></li>
+            <li><a href="../htmlfiles/reciptent1.html">Recipient</a></li>
+            <li><a href="../htmlfiles/donar.html" class="active">Donor</a></li>
+            <li><a href="../htmlfiles/track.html">Track Order</a></li>
+            <li><a href="../htmlfiles/contact.html">Contact</a></li>
+            <li><a href="../htmlfiles/login.html">Login</a></li>
+            <li><a href="../htmlfiles/signup.html">Signup</a></li>
+        </ul>
+    </nav>
+
+    <!-- DONOR DASHBOARD -->
+    <section class="donor-container">
+
+        <div class="dashboard-card card">
+            <h2>Donor Dashboard</h2>
+            <button class="btn" onclick="showForm()">Add Donation</button>
+            <button class="btn">My Donations</button>
+        </div>
+
+        <div id="addForm" class="card form-card" style="display:none;">
+            <h3>Add New Donation</h3>
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Item Name</label>
+                <input type="text" placeholder="Enter item name" required>
+
+                <label>Category</label>
+                <select required>
+                    <option value="">Select category</option>
+                    <option>Food</option>
+                    <option>Clothing</option>
+                    <option>Medicines</option>
+                    <option>Hygiene Kits</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Quantity</label>
+                <input type="number" placeholder="Enter quantity" required>
+
+                <label>Address</label>
+                <textarea placeholder="Enter location" required></textarea>
+
+                <button class="btn" type="submit">Submit Donation</button>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    
+        <p>Donato Hub © 2025</p>
+    </footer>
+
+    <script>
+        function showForm() {
+            const form = document.getElementById("addForm");
+            form.style.display = form.style.display === "block" ? "none" : "block";
+            if (form.style.display === "block") {
+                form.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
+
+</body>
+</html>

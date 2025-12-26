@@ -1,0 +1,191 @@
+/* ----------- Reset ----------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #fff7f2; /* soft warm background */
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----------- Header ----------- */
+.header {
+    background: #ffffff;
+    padding: 20px 40px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 28px;
+    color: #ff5e14;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* ----------- Tracker Container ----------- */
+.tracker-container {
+    width: 400px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-left: 6px solid #ff5e14;
+    text-align: center;
+}
+
+.tracker-container h2 {
+    color: #ff5e14;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.tracker-container label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.tracker-container input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid #ffb992;
+    background: #fff4eb;
+    font-size: 15px;
+    transition: 0.3s;
+    outline: none;
+}
+
+.tracker-container input:focus {
+    border-color: #ff5e14;
+    box-shadow: 0 0 6px rgba(255, 94, 20, 0.4);
+}
+
+.tracker-container button {
+    width: 100%;
+    padding: 12px;
+    background: #ff5e14;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 3px 12px rgba(255, 94, 20, 0.35);
+}
+
+.tracker-container button:hover {
+    background: #e35210;
+    transform: translateY(-2px);
+}
+
+.tracker-container button:active {
+    transform: scale(0.97);
+}
+
+/* ----------- Status Section ----------- */
+.status-section {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #333;
+    min-height: 20px;
+}
+
+/* ----------- Maps Section ----------- */
+.section {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.section h2 {
+    color: #ff5e14;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.section .name {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: #ff5e14;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.section .name:hover {
+    background: #e35210;
+    transform: translateY(-2px);
+}
+
+.maps {
+    margin-top: 20px;
+    border: 3px solid #ffb992;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.maps iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+}
+
+/* ----------- Footer ----------- */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #ffffff;
+    color: #ff5e14;
+    font-weight: bold;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    margin-top: auto;
+}
+
+/* ----------- Responsive ----------- */
+@media (max-width: 480px) {
+    .tracker-container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .maps iframe {
+        height: 250px;
+    }
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: white;
+}
+.navbar {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
